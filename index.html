@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lamaa | Beauty and hair care in Egypt</title>
+<meta name="claude:search" content="Lamaa is an Egyptian-themed online shop for cleansing, beauty and hair styling products. Shoppers browse categories, search, follow buttons to Amazon.eg to buy. It has a glowing, colourful Nile night look.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{color-scheme:dark;--bg:#0b0a2a;--card:#17154a;--ink:#fff3d6;--mute:#c5bfe8;--gold:#ffcb5c;--pink:#ff5fb0;--aqua:#3ee6d8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;background:radial-gradient(circle at 10% 30%,#ff5fb026,transparent 45%),radial-gradient(circle at 90% 70%,#3ee6d826,transparent 45%),var(--bg)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3,.logo{font-family:Cinzel,Georgia,serif;line-height:1.2;margin:0}
+input,button{font:inherit}button,.btn{cursor:pointer;border:0;border-radius:30px;padding:9px 16px;background:linear-gradient(90deg,var(--gold),#ff8fa8);color:#1a0f33;font-weight:600;text-decoration:none;display:inline-block;text-align:center}
+.btn:hover{box-shadow:0 0 18px var(--pink)}:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:#0b0a2af2;border-bottom:2px solid var(--gold);box-shadow:0 4px 20px #ff5fb055;z-index:5}
+.bar,main,footer{max-width:1000px;margin:auto;padding:12px 16px}
+.logo{font-size:1.5rem;font-weight:800;color:var(--gold);text-shadow:0 0 14px #ffcb5caa}
+input{width:100%;padding:10px 16px;border:1px solid var(--aqua);border-radius:30px;background:var(--card);color:var(--ink)}
+#subs:empty{display:none}nav{display:flex;gap:6px;overflow-x:auto;margin-top:8px;padding:3px}
+nav button{white-space:nowrap;background:transparent;color:var(--ink);border:1px solid var(--pink)}
+nav button[aria-pressed=true]{background:linear-gradient(90deg,var(--gold),#ff8fa8);color:#1a0f33;box-shadow:0 0 12px var(--pink)}
+.hero{position:relative;overflow:hidden;text-align:center;border-radius:24px;border:2px solid var(--gold);box-shadow:0 0 30px #ff5fb066;background:#1b1256;margin-bottom:24px}
+.hero svg{display:block;width:100%;height:auto}.hero div{padding:18px}
+.hero h1{font-size:clamp(1.8rem,6vw,3rem);text-shadow:0 0 18px var(--pink)}
+h2{color:var(--gold)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:16px;margin-top:12px}
+.p{background:linear-gradient(160deg,#221d66,var(--card));border-radius:90px 90px 16px 16px;border:1px solid var(--aqua);box-shadow:0 0 16px #3ee6d840;padding:10px;display:flex;flex-direction:column;gap:6px;text-align:center}
+.pic{border-radius:80px 80px 10px 10px;font-size:3.2rem;padding:24px 0;background:radial-gradient(circle at 50% 70%,#ff5fb0,#4b2a9c 70%)}
+img.pic{width:100%;height:150px;object-fit:contain;padding:8px;background:#fff}
+.p h3{font-size:1rem}.p strong{color:var(--gold)}.buy{margin-top:auto;display:grid}.mute{color:var(--mute);font-size:.9rem}
+img,svg,video,iframe,embed,object{max-width:100%}img,video{height:auto}
+body{overflow-wrap:break-word}#menu{display:none}
+@media (max-width:700px){
+.mute,.p h3{font-size:1rem}
+button,.btn,input{min-height:44px;min-width:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center}
+footer a{display:inline-block;min-height:44px}
+#menu{display:block;margin-top:8px;width:100%}
+#navs{display:none;max-height:55vh;overflow-y:auto}#navs.open{display:block}
+nav{flex-wrap:wrap;overflow:visible}
+#grid{grid-template-columns:repeat(auto-fill,minmax(min(165px,100%),1fr))}
+}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<div class="row"><div class="logo">✨ Lamaa</div></div>
+<button id="menu" aria-expanded="false" aria-controls="navs">☰ Menu</button>
+<input id="q" type="search" placeholder="Search for a product" aria-label="Search for a product" style="margin-top:8px">
+<div id="navs"><nav id="tabs" aria-label="Categories"></nav><nav id="subs" aria-label="Subcategories"></nav></div>
+</div></header>
+<main>
+<section class="hero" id="hero"><svg viewBox="0 0 400 180" aria-hidden="true"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#120b45"/><stop offset="1" stop-color="#b3397f"/></linearGradient></defs><rect width="400" height="115" fill="url(#sky)"/><circle cx="325" cy="35" r="19" fill="#ffe29a"/><g fill="#fff"><circle cx="35" cy="22" r="1.5"/><circle cx="95" cy="45" r="1"/><circle cx="160" cy="18" r="1.5"/><circle cx="240" cy="38" r="1"/><circle cx="375" cy="70" r="1.5"/></g><path d="M20 115 80 55l60 60zM110 115l40-40 40 40z" fill="#321550"/><rect y="115" width="400" height="65" fill="#13205c"/><path d="M265 122h75l-14 11h-48zM300 120V50l35 66zM297 120V68l-27 50z" fill="#fff3d6"/><g stroke-width="3" stroke-linecap="round"><path stroke="#ff5fb0" d="M30 132h50M140 160h70M330 150h40"/><path stroke="#3ee6d8" d="M80 148h60M230 170h50M20 168h35"/><path stroke="#ffcb5c" d="M310 140h30M305 156h40M315 172h20M180 130h30"/></g></svg><div><h1>Glow like Egyptian royalty</h1><p>Skin care, makeup, hair, healthy snacks, gym and lifestyle picks, picked from Amazon Egypt.</p></div></section>
+<h2 id="heading"></h2>
+<div id="grid"></div>
+<p><a class="btn" id="more" target="_blank" rel="noopener sponsored"></a></p>
+</main>
+<footer class="mute">Prices are approximate, found in December 2026, and may have changed. Check Amazon.eg. Ingredients are simplified, so read the pack, especially if you have allergies. <span id="disc"></span></footer>
+
+<script>
+// Your Amazon.eg Associates tag goes between the quotes once you have it
+const TAG="";
+// [name, category, icon]
+// [name, category, icon, description, ingredients, price, direct link, your own photo]
+const P=[["Garnier SkinActive Micellar Cleansing Water Classic 100ml", "Cleansers", "💧", "No-rinse cleanser and makeup remover.", "Inside: water, gentle cleansing micelles, glycerin", 98, "", ""], ["Garnier Skin Naturals Light Daily Face Wash 50ml", "Cleansers", "🧼", "Daily foaming face wash.", "Inside: glycerin, salicylic acid, lemon extract", 59, "", ""], ["Argento Clear Facial Cleanser 200ml", "Cleansers", "🫧", "Gel cleanser for oily and combination skin.", "Inside: glycolic acid, tea tree oil, vitamin E, retinol", 199, "https://www.amazon.eg/-/en/dp/B09JSXLKD4", ""], ["Maybelline Fit Me Concealer Medium 25", "Face makeup", "✨", "Covers dark circles and spots.", "Inside: water, silicones, colour pigments", 550, "", ""], ["Maybelline Superstay Matte Ink Liquid Lipstick 65 Seductress", "Lip makeup", "💄", "Long-wear matte liquid lipstick.", "Inside: colour pigments, silicones, long-wear polymers", 479, "", ""], ["Maybelline Fit Me Matte + Poreless Foundation 105", "Face makeup", "🌸", "Matte foundation for a smoother look.", "Inside: water, silicones, clay, colour pigments", 436, "", ""], ["Shaan Soothing Gel 120 gm", "Moisturisers", "🌿", "Light moisturising gel for face and body.", "Inside: aloe vera, panthenol, glycerin, allantoin, vitamin E, almond oil", 136, "https://www.amazon.eg/-/en/dp/B08WT28ZDM", ""], ["Aloe Eva Strengthening Shampoo Aloe Vera and Argan Oil 230ml", "Shampoo and care", "🧴", "Shampoo to help strengthen hair.", "Inside: aloe vera, argan oil", 57, "", ""], ["BaByliss Air Wand 3 in 1 AS6553E", "Styling appliances", "💨", "Dries, straightens and styles.", "Features: 1600W, ionic, 3 attachments", 0, "", ""], ["Kemei KM-531 Professional Hair Straightener", "Styling appliances", "♨️", "Flat iron for straightening hair.", "Features: heated plates", 255, "", ""], ["Vetelly Professional Wooden Hair Brush", "Brushes", "🪮", "Wooden brush for detangling and styling.", "Features: dual nylon bristles", 49, "", ""], ["Fashion Mania Bounce Curl Define Styling Brush", "Brushes", "➰", "Brush to shape and define curls.", "Features: for wet or dry hair", 134, "", ""], ["SportQ Latex Resistance Bands Set", "Resistance bands", "🏋️", "Bands for strength and stretching.", "Features: latex, set", 220, "", ""], ["Resistance Loop Bands Set of 5", "Resistance bands", "➰", "Small loop bands for home workouts.", "Features: 5 bands", 78, "", ""], ["londys Resistance Bands", "Resistance bands", "🤸", "Long bands for stretching and training.", "Features: non-latex, 5 levels", 145, "", ""], ["Yoga mat", "Mats", "🧘", "Padded mat for floor exercise.", "Features: compare thickness and grip", 0, "", ""], ["Neoprene dumbbells", "Weights", "💪", "Hand weights for home training.", "Features: choose your weight", 0, "", ""], ["Insulated water bottle", "Bottles", "🚰", "Keeps drinks cool on the go.", "Features: compare size and lid", 0, "", ""], ["Gym bag", "Bags", "🎒", "Carry your gym kit.", "Features: compare size and pockets", 0, "", ""], ["Aroma diffuser", "Home and wellness", "🕯️", "Adds scent to a room.", "Features: compare tank size", 0, "", ""], ["Seche Freeze Dried Strawberry Slices", "Freeze-dried fruit", "🍓", "Light, crunchy fruit snack.", "Main fruit: strawberry. Check the pack for ingredients", 65, "", ""], ["Seche Freeze Dried Mango Chunks", "Freeze-dried fruit", "🥭", "Crunchy mango pieces.", "Main fruit: mango. Check the pack for ingredients", 65, "", ""], ["Reefna Freeze Dried Fruit Mix 50g", "Freeze-dried fruit", "🍑", "Mixed crunchy fruit.", "Inside: strawberry, mango, apricot", 185, "https://www.amazon.eg/-/en/dp/B0FBL521LZ", ""], ["Abu Auf Raisins 250g", "Dried fruit and snacks", "🍇", "Sweet, chewy snack.", "Inside: raisins. Check the pack for ingredients", 85, "", ""], ["Abu Auf Trail Mix Nuts and Dried Fruits 25g", "Dried fruit and snacks", "🥜", "Small snack pack.", "Contains nuts. Check the pack for ingredients", 0, "", ""], ["Sante Fruit Muesli 350g", "Dried fruit and snacks", "🥣", "Breakfast cereal with fruit.", "Inside: cereal and fruit. Check the pack for ingredients", 181, "", ""], ["Sunscreen SPF 50", "Moisturisers", "☀️", "Daily sun protection.", "Compare options on Amazon", 0, "", ""], ["Hand cream", "Moisturisers", "🤲", "Softens dry hands.", "Compare options on Amazon", 0, "", ""], ["Mascara", "Face makeup", "👁️", "Defines lashes.", "Compare options on Amazon", 0, "", ""], ["Lip balm", "Lip makeup", "👄", "Helps with dry lips.", "Compare options on Amazon", 0, "", ""], ["Hair mask", "Shampoo and care", "🥥", "Deep care for dry hair.", "Compare options on Amazon", 0, "", ""], ["Curling iron", "Styling appliances", "🌀", "Creates curls and waves.", "Compare options on Amazon", 0, "", ""], ["Jump rope", "Weights", "🪢", "Simple cardio training.", "Compare options on Amazon", 0, "", ""], ["Foam roller", "Mats", "🛞", "For stretching after exercise.", "Compare options on Amazon", 0, "", ""], ["Gym towel", "Bags", "🧣", "Compact towel for workouts.", "Compare options on Amazon", 0, "", ""], ["Scented candle", "Home and wellness", "🕯️", "Warm light and scent.", "Compare options on Amazon", 0, "", ""]];
+const $=id=>document.getElementById(id);
+// Add a category or subcategory here, then give products the subcategory name
+const CATS={"Skin care":["Cleansers","Moisturisers"],"Makeup":["Face makeup","Lip makeup"],"Hair care and styling":["Shampoo and care","Styling appliances","Brushes"],"Gym and fitness":["Resistance bands","Mats","Weights"],"Healthy food":["Freeze-dried fruit","Dried fruit and snacks"],"Lifestyle":["Bottles","Bags","Home and wellness"]};
+let cat="All",sub="";
+const amazon=u=>u+(TAG?(u.includes("?")?"&":"?")+"tag="+TAG:"");
+function tabs(el,list,current,pick){el.innerHTML="";list.forEach(c=>{const b=document.createElement("button");b.textContent=c;b.setAttribute("aria-pressed",c===current);b.onclick=()=>{pick(c);$("q").value="";show();scrollTo(0,0)};el.append(b)})}
+function show(){
+const q=$("q").value.trim().toLowerCase();
+tabs($("tabs"),["All",...Object.keys(CATS)],cat,c=>{cat=c;sub=""});
+tabs($("subs"),cat==="All"?[]:["Everything",...CATS[cat]],sub||"Everything",c=>sub=c==="Everything"?"":c);
+$("hero").hidden=cat!=="All"||!!q;
+$("heading").textContent=q?"Search results":sub||(cat==="All"?"All products":cat);
+const list=P.filter(p=>q?(p[0]+" "+p[1]).toLowerCase().includes(q):cat==="All"||(sub?p[1]===sub:CATS[cat].includes(p[1])));
+$("grid").innerHTML=list.map(p=>`<article class="p">${p[7]?`<img class="pic" src="${p[7]}" alt="${p[0]}">`:`<div class="pic" aria-hidden="true">${p[2]}</div>`}<h3>${p[0]}</h3><div>${p[3]}</div><div class="mute">${p[4]}</div><strong>${p[5]?"About "+p[5]+" EGP":"See price on Amazon"}</strong><div class="buy"><a class="btn" target="_blank" rel="noopener sponsored" href="${amazon(p[6]||"https://www.amazon.eg/s?k="+encodeURIComponent(p[0]))}">View on Amazon</a></div></article>`).join("")||"<p>No products found. Try another word, or tap All.</p>";
+$("more").hidden=!sub||!!q;$("more").textContent="More "+sub.toLowerCase()+" on Amazon";$("more").href=amazon("https://www.amazon.eg/s?k="+encodeURIComponent(sub));
+}
+$("q").oninput=show;
+const menu=open=>{$("navs").classList.toggle("open",open);$("menu").setAttribute("aria-expanded",open)};
+$("menu").onclick=()=>menu(!$("navs").classList.contains("open"));
+$("subs").addEventListener("click",e=>{if(e.target.closest("button"))menu(false)});
+$("tabs").addEventListener("click",()=>{if(cat==="All")menu(false)});
+show();
+if(TAG)$("disc").textContent="As an Amazon Associate I earn from qualifying purchases.";
+</script>
+</body>
+</html>
